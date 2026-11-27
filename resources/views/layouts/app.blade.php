@@ -8,8 +8,12 @@
     {{-- Splash screen --}}
     <style>
         :root {
-            --bg: #040a18;
+            --bg: linear-gradient(to bottom right, #eff6ff, #eef2ff, #ede9fe);
             --s: 1;
+        }
+
+        html.dark {
+            --bg: linear-gradient(to bottom right, #0f172a, #0f172a, #1e293b);
         }
 
         #splash,
@@ -24,10 +28,14 @@
             display: grid;
             place-items: center;
             background: var(--bg);
-            color: #dfe6f5;
+            color: #1e293b;
             font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
             padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
             transition: opacity .3s ease, visibility .3s;
+        }
+
+        html.dark #splash {
+            color: #f1f5f9;
         }
 
         #splash.done {
