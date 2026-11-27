@@ -1,0 +1,20 @@
+# EventKita - InfinityFree
+# Semua file Laravel ikut ter-upload ke htdocs, request dilempar ke folder public/.
+
+RewriteEngine On
+
+# Link storage (pengganti `php artisan storage:link`)
+RewriteRule ^storage/(.*)$ /storage/app/public/$1 [END]
+
+# Jangan izinkan akses langsung ke file/folder sensitif
+RewriteRule ^\.env - [F,L]
+RewriteRule ^(composer\.(json|lock)|artisan|package(-lock)?\.json|vite\.config\.js|tailwind\.config\.js|phpunit\.xml|eventkita\.sql|PANDUAN-INFINITYFREE\.md)$ - [F,L]
+RewriteRule ^deploy(/.*)?$ - [F,L]
+RewriteRule ^(app|bootstrap|config|database|resources|routes|tests|vendor|ErrorWeb|conf|\.claude)(/.*)?$ - [F,L]
+
+# Request yang memang sudah menuju public/ jangan di-rewrite ulang
+RewriteRule ^public(/.*)?$ - [L]
+
+# Lempar request ke front controller / aset di public/
+RewriteRule ^$ /public/index.php [L]
+RewriteRule ^(.*)$ /public/$1 [L]
