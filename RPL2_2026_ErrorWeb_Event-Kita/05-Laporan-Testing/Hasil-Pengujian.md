@@ -54,6 +54,6 @@ Cakupan test fitur:
 7. Detail publik hanya menampilkan event `publish`.
 8. Pilihan status event disamakan dengan enum database.
 
-## Kesimpulan
+## Catatan Sinkronisasi
 
-Aplikasi dapat diakses melalui route publik, proteksi akses berjalan, dan seluruh test otomatis lulus. Temuan pengujian awal telah diperbaiki dan diverifikasi ulang sebelum aplikasi dinyatakan siap dikumpulkan.
+Dokumen ini merangkum hasil pengujian yang terdokumentasi. Jika ada perubahan kode atau dokumentasi setelahnya, lakukan verifikasi ulang dan perbarui tabel/angka di laporan ini.

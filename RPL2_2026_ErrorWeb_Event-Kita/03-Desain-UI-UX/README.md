@@ -78,7 +78,7 @@ Tautan alternatif dari landing page menuju `Registrasi Peserta`, dan dari landin
 ## 5. Catatan Implementasi
 
 - Desain dibuat untuk lebar desktop 1280 px; implementasi Blade memakai utilitas responsif Tailwind untuk layar lebih kecil.
-- Status pada desain menggunakan representasi teks/badge: `pending`, `diterima`, `ditolak`, `publish`, `draft`.
+- Status pada desain menggunakan representasi teks/badge: `pending`, `diterima`, `ditolak` untuk registrasi, dan `draft`, `publish`, `selesai`, `batal` untuk event.
 - Tombol dan field pada SVG merupakan panduan visual, bukan komponen interaktif.
 - Seluruh SVG telah divalidasi sebagai XML sehingga aman dibuka di browser maupun editor vektor.
 
@@ -87,7 +87,7 @@ Tautan alternatif dari landing page menuju `Registrasi Peserta`, dan dari landin
 Semua file SVG di folder ini dan folder `02-Rancangan-Sistem` telah melalui pemeriksaan:
 
 ```powershell
-Get-ChildItem -Recurse -Filter *.svg .\ErrorWeb | ForEach-Object {
+Get-ChildItem -Recurse -Filter *.svg .\RPL2_2026_ErrorWeb_Event-Kita | ForEach-Object {
     [xml](Get-Content -Raw $_.FullName) | Out-Null
 }
 ```

@@ -1,14 +1,14 @@
 # Pengembangan Aplikasi — EventKita
 
-Folder ini berisi tautan ke kode sumber aplikasi EventKita. Kode tidak disalin ke dalam folder ini karena aplikasi Laravel berada langsung di root repository.
+Folder ini berisi catatan pengembangan aplikasi EventKita. Kode tidak disalin ke dalam folder ini karena aplikasi Laravel berada langsung di root repository.
 
-## Repositori GitHub
+## Repositori
 
-| Keterangan | Tautan |
+| Keterangan | Nilai |
 | --- | --- |
-| Repositori | [si-oss08/event-kita](https://github.com/si-oss08/event-kita) |
-| URL clone | `https://github.com/si-oss08/event-kita.git` |
-| Branch utama | `main` |
+| Repositori GitHub | [OzraFerdian/EventKita](https://github.com/OzraFerdian/EventKita) |
+| URL clone | `https://github.com/OzraFerdian/EventKita.git` |
+| Branch kerja saat ini | `main` |
 
 ## Struktur Kode di Repository
 
@@ -21,8 +21,8 @@ Folder ini berisi tautan ke kode sumber aplikasi EventKita. Kode tidak disalin k
 
 ## Cara Menjalankan Secara Lokal
 
-1. Clone repository: `git clone https://github.com/si-oss08/event-kita.git`.
+1. Clone repository: `git clone https://github.com/OzraFerdian/EventKita.git`.
 2. Jalankan `composer install` dan `npm install`.
 3. Salin `.env.example` menjadi `.env`, lalu sesuaikan koneksi database.
 4. Jalankan `php artisan key:generate` dan `php artisan migrate --seed`.
-5. Jalankan `npm run dev` dan `php artisan serve`.
+5. Jalankan `npm run dev` dan `php artisan serve`, atau gunakan Laravel Herd (`http://eventkita.test/`).

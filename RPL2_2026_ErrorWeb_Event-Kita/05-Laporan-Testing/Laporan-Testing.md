@@ -129,7 +129,11 @@ Catatan lanjutan: verifikasi visual berupa screenshot tidak dapat dilakukan pada
 
 Perbaikan dilakukan setelah pengujian awal dan tidak mengubah cakupan fitur aplikasi. Seluruh perubahan telah diverifikasi dengan test otomatis dan pemeriksaan manual pada route utama.
 
-## 9. Daftar Dokumen Terkait
+## 9. Catatan Sinkronisasi
+
+Laporan ini merupakan artefak pengujian yang ada di folder deliverable. Setelah pembaruan dokumentasi atau kode, jalankan ulang pengujian yang relevan dan perbarui angka/temuan agar tetap sesuai kondisi project terbaru.
+
+## 10. Daftar Dokumen Terkait
 
 - [`Hasil-Pengujian.md`](Hasil-Pengujian.md) — rekap ringkas hasil pengujian.
 - [`../07-Laporan-Akhir/Laporan-Akhir.md`](../07-Laporan-Akhir/Laporan-Akhir.md) — laporan akhir proyek.

@@ -140,7 +140,7 @@ Alur: login admin → buka menu verifikasi → lihat daftar pendaftar → pilih 
 
 Diagram: [`08-Aktivitas-Kelola-Event.svg`](08-Aktivitas-Kelola-Event.svg)
 
-Alur: login admin → buka dashboard → pilih tambah/edit event → isi form → validasi server → unggah poster opsional → simpan event (`draft`/`publish`) → tampilkan notifikasi.
+Alur: login admin → buka dashboard → pilih tambah/edit event → isi form → validasi server → unggah poster opsional → simpan event (`draft`/`publish`/`selesai`/`batal`) → tampilkan notifikasi.
 
 ### 8.4 Registrasi Akun
 
@@ -156,7 +156,7 @@ Alur: buka halaman registrasi → isi data → validasi → simpan user → logi
 | Login Peserta | `email` required email; `password` required |
 | Profil | `name` required string maks. 255; `password` nullable min 8 dan `confirmed` |
 | Login Admin | `username` required; `password` required |
-| Event | `judul`, `deskripsi`, `lokasi`, `tanggal_mulai`, `tanggal_selesai`, `kuota`, `harga`, `status` wajib; `tanggal_selesai` `after_or_equal:tanggal_mulai`; `kuota` `min:1`; `harga` `min:0`; `status` `in:draft,publish`; poster opsional `image|mimes:jpeg,png,jpg|max:2048` |
+| Event | `judul`, `deskripsi`, `lokasi`, `tanggal_mulai`, `tanggal_selesai`, `kuota`, `harga`, `status` wajib; `tanggal_selesai` `after_or_equal:tanggal_mulai`; `kuota` `min:1`; `harga` `min:0`; `status` `in:draft,publish,selesai,batal`; poster opsional `image|mimes:jpeg,png,jpg|max:2048` |
 | Verifikasi | `status` required `in:diterima,ditolak`; `catatan` nullable string |
 
 ## 10. Mekanisme Keamanan

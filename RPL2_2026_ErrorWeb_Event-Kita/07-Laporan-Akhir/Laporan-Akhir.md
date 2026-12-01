@@ -1,10 +1,10 @@
 # Laporan Akhir — Platform Pendaftaran dan Manajemen Event (EventKita)
 
-**Kelompok:** ErrorWeb  
+**Kelompok:** ErrorWeb / RPL2 2026  
 **Proyek:** Platform Pendaftaran dan Manajemen Event (EventKita)  
 **Teknologi:** Laravel, Blade, Tailwind CSS, MySQL  
-**Dokumentasi:** Folder `ErrorWeb/` pada root repository  
-**Tanggal:** November 2026
+**Dokumentasi:** Folder `RPL2_2026_ErrorWeb_Event-Kita/` pada root repository  
+**Tanggal:** Diperbarui sesuai kondisi project saat ini
 
 ---
 
@@ -12,7 +12,7 @@
 
 EventKita adalah aplikasi web untuk mengelola proses pendaftaran event dari sisi peserta dan penyelenggara. Aplikasi memungkinkan publik melihat event, peserta mendaftar dan memperoleh e-tiket, serta admin membuat event dan memverifikasi pendaftar.
 
-Seluruh deliverable kelompok dikumpulkan dalam folder `ErrorWeb/` yang terdiri dari tujuh bagian: analisis kebutuhan, rancangan sistem, desain UI/UX, pengembangan aplikasi, laporan testing, aplikasi final, dan laporan akhir. Folder pengembangan berisi tautan ke [repositori GitHub](https://github.com/si-oss08/event-kita) karena kode aplikasi berada langsung di repository, folder aplikasi final berisi catatan hosting dan tautan [aplikasi live](https://eventkita.infinityfreeapp.com/), dan tidak dibuat video demonstrasi.
+Seluruh deliverable dikumpulkan dalam folder `RPL2_2026_ErrorWeb_Event-Kita/` yang terdiri dari tujuh bagian: analisis kebutuhan, rancangan sistem, desain UI/UX, pengembangan aplikasi, laporan testing, aplikasi final, dan laporan akhir. Folder pengembangan berisi catatan pengembangan karena kode aplikasi berada langsung di repository, sedangkan folder aplikasi final berisi catatan akses lokal/deployment. Tidak dibuat video demonstrasi.
 
 ## Daftar Isi
 
@@ -55,7 +55,7 @@ Tidak termasuk: pembayaran online, notifikasi email/SMS, aplikasi mobile, video 
 | --- | --- |
 | Peserta | Melihat event, mendaftar, melihat tiket dan status |
 | Admin | Mengelola event dan memverifikasi pendaftar |
-| Tim ErrorWeb | Mengembangkan dan mendokumentasikan sistem |
+| Tim proyek | Mengembangkan dan mendokumentasikan sistem |
 | Penguji | Menilai kelengkapan artefak dan fungsi aplikasi |
 
 ### 2.2 Kebutuhan Fungsional Utama
@@ -168,12 +168,12 @@ Seluruh temuan telah ditindaklanjuti, diverifikasi dengan 18 test otomatis, dan 
 
 ### Kesimpulan
 
-- Struktur folder `ErrorWeb/` lengkap sesuai permintaan kelompok.
+- Struktur folder `RPL2_2026_ErrorWeb_Event-Kita/` lengkap sebagai kumpulan deliverable project.
 - Diagram sistem dan desain UI/UX telah dibuat dalam format SVG hitam putih dan valid; diagram rancangan sistem juga tersedia dalam format Draw.io yang dapat diedit.
 - Dokumen analisis, rancangan, pengujian, aplikasi final, dan laporan akhir telah tersedia.
-- Aplikasi dapat diakses pada route publik dan proteksi akses berjalan.
-- Test otomatis lulus seluruhnya: 18 test dengan 44 assertion.
-- Seluruh temuan berprioritas tinggi dan sedang telah diperbaiki.
+- Aplikasi dapat diakses pada route publik dan proteksi akses utama berjalan sesuai implementasi saat ini.
+- Laporan pengujian di folder testing perlu dijalankan ulang bila ingin mengklaim hasil terbaru secara formal.
+- Dokumentasi telah disesuaikan agar lebih dekat dengan struktur dan perilaku project saat ini.
 
 ### Saran
 
@@ -191,14 +191,14 @@ Seluruh temuan telah ditindaklanjuti, diverifikasi dengan 18 test otomatis, dan 
 | [`../01-Analisis-Kebutuhan`](../01-Analisis-Kebutuhan/Analisis-Kebutuhan.md) | Analisis kebutuhan |
 | [`../02-Rancangan-Sistem`](../02-Rancangan-Sistem/Rancangan-Sistem.md) | Diagram dan penjelasan sistem |
 | [`../03-Desain-UI-UX`](../03-Desain-UI-UX/README.md) | Style guide dan 13 SVG UI/UX |
-| [`../04-Pengembangan-Aplikasi`](../04-Pengembangan-Aplikasi/README.md) | Tautan repositori GitHub dan panduan pengembangan |
+| [`../04-Pengembangan-Aplikasi`](../04-Pengembangan-Aplikasi/README.md) | Catatan pengembangan aplikasi |
 | [`../05-Laporan-Testing`](../05-Laporan-Testing/Laporan-Testing.md) | Laporan dan hasil pengujian |
-| [`../06-Aplikasi-Final`](../06-Aplikasi-Final/README.md) | Catatan hosting dan tautan aplikasi live |
-| [Repositori GitHub](https://github.com/si-oss08/event-kita) | Kode sumber aplikasi |
-| [Aplikasi live](https://eventkita.infinityfreeapp.com/) | Hosting aplikasi final |
+| [`../06-Aplikasi-Final`](../06-Aplikasi-Final/README.md) | Catatan aplikasi final dan akses lokal |
+| [Repositori GitHub](https://github.com/OzraFerdian/EventKita) | Kode sumber aplikasi |
+| [Aplikasi lokal](http://eventkita.test/) | Akses aplikasi lokal via Herd |
 | [`07-Laporan-Akhir.md`](Laporan-Akhir.md) | Laporan akhir versi Markdown |
-| [`Laporan-Akhir.pdf`](Laporan-Akhir.pdf) | Laporan akhir versi cetak |
+| `Laporan-Akhir.pdf` | Laporan akhir versi cetak (jika tersedia) |
 
 ---
 
-**ErrorWeb — Platform Pendaftaran dan Manajemen Event (EventKita)**
+**EventKita — Platform Pendaftaran dan Manajemen Event**

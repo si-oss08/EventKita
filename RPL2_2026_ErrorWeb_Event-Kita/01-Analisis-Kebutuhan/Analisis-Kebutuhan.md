@@ -4,7 +4,7 @@
 
 Penyelenggaraan event—baik seminar, workshop, maupun acara komunitas—memerlukan mekanisme pendaftaran yang rapi, transparan, dan mudah diakses. Proses yang masih dilakukan secara manual seperti melalui formulir kertas atau penyebaran tautan tanpa pengelolaan data sering menimbulkan duplikasi pendaftaran, kesulitan verifikasi, serta kurangnya informasi status bagi peserta.
 
-EventKita hadir sebagai platform web untuk mengelola siklus pendaftaran event: mulai dari publikasi event, registrasi akun peserta, pendaftaran event, penerbitan e-tiket, hingga verifikasi pendaftar oleh admin. Aplikasi dibangun menggunakan Laravel dan dokumentasi proyeknya dikumpulkan dalam folder `ErrorWeb/`.
+EventKita hadir sebagai platform web untuk mengelola siklus pendaftaran event: mulai dari publikasi event, registrasi akun peserta, pendaftaran event, penerbitan e-tiket, hingga verifikasi pendaftar oleh admin. Aplikasi dibangun menggunakan Laravel dan dokumentasi proyeknya dikumpulkan dalam folder `RPL2_2026_ErrorWeb_Event-Kita/`.
 
 ## 2. Rumusan Masalah
 
@@ -121,13 +121,13 @@ Menyediakan platform pendaftaran dan manajemen event berbasis web yang memungkin
 - Database MySQL tersedia dengan nama `event_kita` untuk lingkungan lokal.
 - Admin dan peserta sudah memiliki akun sebelum pengujian fitur area terproteksi.
 - Poster event berupa gambar `jpeg`, `png`, atau `jpg` dengan ukuran maksimal 2 MB.
-- Tim melakukan hosting aplikasi pada InfinityFree, sehingga folder aplikasi final hanya berisi catatan dan tautan [aplikasi live](https://eventkita.infinityfreeapp.com/).
+- Aplikasi dapat dijalankan secara lokal melalui Laravel Herd pada domain `http://eventkita.test/`.
 
 ### Kendala
 
 - Pengujian otomatis bawaan menggunakan SQLite `:memory:` sementara konfigurasi aplikasi memakai MySQL; tanpa migrasi pada test database, test feature akan gagal.
 - Verifikasi visual langsung melalui screenshot tidak tersedia pada lingkungan agent, sehingga pengecekan desain dilakukan melalui validasi XML SVG dan pemeriksaan struktur.
-- Folder `04-Pengembangan-Aplikasi/` berisi tautan [repositori GitHub](https://github.com/si-oss08/event-kita) karena kode sumber berada langsung di root repository.
+- Folder `04-Pengembangan-Aplikasi/` berisi catatan pengembangan karena kode sumber berada langsung di root repository.
 
 ## 10. Daftar Halaman
 

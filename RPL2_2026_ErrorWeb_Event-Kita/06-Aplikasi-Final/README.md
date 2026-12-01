@@ -1,26 +1,26 @@
 # Aplikasi Final — EventKita
 
-Folder ini sengaja **hanya berisi catatan**. Aplikasi final sudah di-hosting, sehingga tidak disimpan file hasil build, arsip, atau salinan kode di dalam folder ini.
+Folder ini berisi catatan aplikasi final. Kode sumber tetap berada di root repository Laravel; folder ini tidak menyimpan salinan kode atau arsip build.
 
 ## Status
 
 | Keterangan | Isi |
 | --- | --- |
 | Sumber aplikasi | Root repository Laravel (`app/`, `routes/`, `resources/`, `database/`) |
-| Repositori GitHub | [si-oss08/event-kita](https://github.com/si-oss08/event-kita) |
-| Hosting | [eventkita.infinityfreeapp.com](https://eventkita.infinityfreeapp.com/) |
+| Repositori GitHub | [OzraFerdian/EventKita](https://github.com/OzraFerdian/EventKita) |
+| Akses lokal | [eventkita.test](http://eventkita.test/) |
 | Isi folder | Catatan ini saja |
 | Video demo | Tidak dibuat |
 | Perubahan kode pada dokumentasi ini | Tidak ada |
 
 ## Tautan Aplikasi
 
-- Aplikasi live: [https://eventkita.infinityfreeapp.com/](https://eventkita.infinityfreeapp.com/)
-- Kode sumber: [https://github.com/si-oss08/event-kita](https://github.com/si-oss08/event-kita)
+- Aplikasi lokal: [http://eventkita.test/](http://eventkita.test/)
+- Kode sumber: [https://github.com/OzraFerdian/EventKita](https://github.com/OzraFerdian/EventKita)
 
-## Catatan Deployment
+## Catatan Deployment / Akses
 
-Saat aplikasi dipasang di server/hosting, langkah umum yang perlu dilakukan:
+Saat aplikasi dijalankan di server atau lingkungan lokal, langkah umum yang perlu dilakukan:
 
 1. Sesuaikan `.env` dengan kredensial database produksi.
 2. Jalankan `composer install --optimize-autoloader --no-dev`.
@@ -42,4 +42,4 @@ Saat aplikasi dipasang di server/hosting, langkah umum yang perlu dilakukan:
 
 ## Catatan Sebelum Produksi
 
-Seluruh temuan pada [`../05-Laporan-Testing/Laporan-Testing.md`](../05-Laporan-Testing/Laporan-Testing.md) telah diperbaiki dan diverifikasi dengan 18 test otomatis (44 assertion). Sebelum dipakai publik, cukup pastikan konfigurasi `.env`, migrasi, dan tautan storage sudah sesuai dengan server hosting.
+Sebelum dinyatakan final, pastikan konfigurasi `.env`, migrasi, storage link, akun admin, dan hasil pengujian terbaru sudah diverifikasi ulang sesuai kondisi project saat ini.
