@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="950" viewBox="0 0 950 950">
+<title>09-Aktivitas-Registrasi-Akun</title>
+<rect width="950" height="950" fill="#ffffff"/>
+<text x="56" y="46.72" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111" text-anchor="start"><tspan x="56" dy="0">Activity Diagram — Registrasi Akun</tspan></text>
+<text x="56" y="68.86" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#8a8a8a" text-anchor="start"><tspan x="56" dy="0">Alur pembuatan akun peserta beserta validasi dan login otomatis.</tspan></text>
+<path d="M 50 890 L 900 890" fill="none" stroke="#c9c9c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="915.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="start"><tspan x="56" dy="0">ERRORWEB • EVENTKITA • RANCANGAN SISTEM</tspan></text>
+<text x="894" y="915.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="end"><tspan x="894" dy="0">Platform Pendaftaran dan Manajemen Event</tspan></text>
+<ellipse cx="475" cy="130" rx="14" ry="14" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<path d="M 475 144 L 475 172" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,172 470.92,162.87 479.08,162.87" fill="#111111"/>
+<rect x="315" y="175" width="320" height="52" rx="5.2" ry="5.2" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="475" y="203.99" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="475" dy="0">Buka halaman Registrasi</tspan></text>
+<path d="M 475 227 L 475 250" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,250 470.92,240.87 479.08,240.87" fill="#111111"/>
+<rect x="295" y="255" width="360" height="52" rx="5.2" ry="5.2" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="475" y="283.99" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="475" dy="0">Isi nama, email, password &amp; konfirmasi</tspan></text>
+<path d="M 475 307 L 475 330" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,330 470.92,320.87 479.08,320.87" fill="#111111"/>
+<rect x="295" y="335" width="360" height="52" rx="5.2" ry="5.2" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="475" y="363.99" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="475" dy="0">Sistem memvalidasi input</tspan></text>
+<path d="M 475 387 L 475 375" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,375 479.08,384.13 470.92,384.13" fill="#111111"/>
+<polygon points="475,378 620,430 475,482 330,430" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="475" y="432.73" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="475" dy="0">Input valid?</tspan></text>
+<text x="630" y="397.34" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#555555" text-anchor="middle"><tspan x="630" dy="0">Tidak</tspan></text>
+<path d="M 620 430 L 700 430 L 700 480" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="700,480 695.92,470.87 704.08,470.87" fill="#111111"/>
+<rect x="590" y="485" width="220" height="52" rx="5.2" ry="5.2" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="700" y="513.99" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="700" dy="0">Tampilkan error validasi</tspan></text>
+<path d="M 810 511 L 880 511 L 880 280 L 295 280" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="295,280 304.13,275.92 304.13,284.08" fill="#8a8a8a"/>
+<text x="488" y="392.34" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#555555" text-anchor="middle"><tspan x="488" dy="0">Ya</tspan></text>
+<path d="M 475 482 L 475 525" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,525 470.92,515.87 479.08,515.87" fill="#111111"/>
+<rect x="325" y="530" width="300" height="52" rx="5.2" ry="5.2" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="475" y="558.99" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="475" dy="0">Simpan akun pengguna baru</tspan></text>
+<path d="M 475 582 L 475 605" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,605 470.92,595.87 479.08,595.87" fill="#111111"/>
+<rect x="325" y="610" width="300" height="52" rx="5.2" ry="5.2" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="475" y="638.99" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="475" dy="0">Login otomatis setelah daftar</tspan></text>
+<path d="M 475 662 L 475 685" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,685 470.92,675.87 479.08,675.87" fill="#111111"/>
+<rect x="325" y="690" width="300" height="52" rx="5.2" ry="5.2" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="475" y="718.99" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111" text-anchor="middle"><tspan x="475" dy="0">Arahkan ke Dashboard</tspan></text>
+<path d="M 475 742 L 475 790" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="475,790 470.92,780.87 479.08,780.87" fill="#111111"/>
+<ellipse cx="475" cy="807" rx="16" ry="16" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<ellipse cx="475" cy="807" rx="9" ry="9" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="66" y="874.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start"><tspan x="66" dy="0">Alur 4 — Registrasi akun peserta</tspan></text>
+</svg>

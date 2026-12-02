@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850">
+<title>01-DFD-Konteks</title>
+<rect width="1400" height="850" fill="#ffffff"/>
+<text x="56" y="46.72" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111" text-anchor="start"><tspan x="56" dy="0">DFD Konteks — EventKita</tspan></text>
+<text x="56" y="68.86" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#8a8a8a" text-anchor="start"><tspan x="56" dy="0">Diagram alir data tingkat konteks: sistem sebagai satu proses dan dua entitas eksternal.</tspan></text>
+<path d="M 50 790 L 1350 790" fill="none" stroke="#c9c9c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="815.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="start"><tspan x="56" dy="0">ERRORWEB • EVENTKITA • RANCANGAN SISTEM</tspan></text>
+<text x="1344" y="815.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="end"><tspan x="1344" dy="0">Platform Pendaftaran dan Manajemen Event</tspan></text>
+<rect x="100" y="375" width="200" height="100" rx="10" ry="10" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="200" y="420.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="200" dy="0">PESERTA</tspan><tspan x="200" dy="15.84">Pengguna / Peserta</tspan></text>
+<rect x="1100" y="375" width="200" height="100" rx="10" ry="10" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1200" y="420.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="1200" dy="0">ADMIN</tspan><tspan x="1200" dy="15.84">Penyelenggara Event</tspan></text>
+<rect x="560" y="340" width="280" height="150" rx="24" ry="24" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+<text x="700" y="398.04" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="700" dy="0">0</tspan><tspan x="700" dy="21.12">SISTEM INFORMASI</tspan><tspan x="700" dy="21.12">EVENTKITA</tspan></text>
+<text x="460" y="376" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="460" dy="0">Data registrasi akun</tspan><tspan x="460" dy="13.2">&amp; pendaftaran event</tspan></text>
+<path d="M 300 405 L 560 405" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="560,405 550.87,409.08 550.87,400.92" fill="#111111"/>
+<text x="450" y="484" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="450" dy="0">Informasi event, e-tiket</tspan><tspan x="450" dy="13.2">&amp; status pendaftaran</tspan></text>
+<path d="M 560 455 L 300 455" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300,455 309.13,450.92 309.13,459.08" fill="#111111"/>
+<text x="1000" y="376" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="1000" dy="0">Data event &amp; keputusan</tspan><tspan x="1000" dy="13.2">verifikasi pendaftar</tspan></text>
+<path d="M 1100 405 L 840 405" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="840,405 849.13,400.92 849.13,409.08" fill="#111111"/>
+<text x="990" y="484" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="990" dy="0">Daftar pendaftar &amp; rekap</tspan><tspan x="990" dy="13.2">event</tspan></text>
+<path d="M 840 455 L 1100 455" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1100,455 1090.87,459.08 1090.87,450.92" fill="#111111"/>
+<rect x="390" y="590" width="620" height="100" rx="8" ry="8" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="1"/>
+<text x="396" y="605" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#222222" text-anchor="start"><tspan x="396" dy="0">KETERANGAN</tspan><tspan x="396" dy="14.52">DFD konteks memetakan EventKita sebagai satu proses utama yang berinteraksi dengan dua entitas</tspan><tspan x="396" dy="14.52">eksternal. Peserta mengirim data akun &amp; pendaftaran; Admin mengirim data event &amp; keputusan verifikasi.</tspan></text>
+</svg>

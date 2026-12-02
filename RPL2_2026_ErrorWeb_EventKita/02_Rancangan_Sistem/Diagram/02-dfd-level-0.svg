@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1030" viewBox="0 0 1680 1030">
+<title>02-DFD-Level-0</title>
+<rect width="1680" height="1030" fill="#ffffff"/>
+<text x="56" y="46.72" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111" text-anchor="start"><tspan x="56" dy="0">DFD Level 0 — EventKita</tspan></text>
+<text x="56" y="68.86" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#8a8a8a" text-anchor="start"><tspan x="56" dy="0">Dekomposisi sistem menjadi lima proses utama dengan empat penyimpanan data.</tspan></text>
+<path d="M 50 970 L 1630 970" fill="none" stroke="#c9c9c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="995.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="start"><tspan x="56" dy="0">ERRORWEB • EVENTKITA • RANCANGAN SISTEM</tspan></text>
+<text x="1624" y="995.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="end"><tspan x="1624" dy="0">Platform Pendaftaran dan Manajemen Event</tspan></text>
+<rect x="50" y="470" width="170" height="90" rx="9" ry="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="135" y="510.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="135" dy="0">PESERTA</tspan><tspan x="135" dy="15.84">Pengguna</tspan></text>
+<rect x="1460" y="470" width="170" height="90" rx="9" ry="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1545" y="510.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="1545" dy="0">ADMIN</tspan><tspan x="1545" dy="15.84">Penyelenggara</tspan></text>
+<rect x="330" y="80" width="240" height="90" rx="9" ry="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="450" y="120.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="450" dy="0">1</tspan><tspan x="450" dy="15.18">Autentikasi &amp; Akun</tspan></text>
+<rect x="720" y="80" width="240" height="90" rx="9" ry="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="840" y="120.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="840" dy="0">2</tspan><tspan x="840" dy="15.18">Kelola Event</tspan></text>
+<rect x="330" y="640" width="240" height="90" rx="9" ry="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="450" y="680.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="450" dy="0">3</tspan><tspan x="450" dy="15.18">Pendaftaran Event</tspan></text>
+<rect x="1110" y="640" width="240" height="90" rx="9" ry="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1230" y="680.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="1230" dy="0">4</tspan><tspan x="1230" dy="15.18">Verifikasi Pendaftar</tspan></text>
+<rect x="720" y="470" width="240" height="90" rx="9" ry="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="840" y="510.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="840" dy="0">5</tspan><tspan x="840" dy="15.18">Informasi &amp; E-Tiket</tspan></text>
+<rect x="330" y="230" width="220" height="64" rx="6.4" ry="6.4" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="336" y="257.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="336" dy="0">D1</tspan><tspan x="336" dy="14.52">users</tspan></text>
+<rect x="730" y="230" width="220" height="64" rx="6.4" ry="6.4" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="736" y="257.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="736" dy="0">D3</tspan><tspan x="736" dy="14.52">events</tspan></text>
+<rect x="1130" y="230" width="220" height="64" rx="6.4" ry="6.4" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1136" y="257.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1136" dy="0">D2</tspan><tspan x="1136" dy="14.52">admins</tspan></text>
+<rect x="730" y="780" width="220" height="64" rx="6.4" ry="6.4" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="736" y="807.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="736" dy="0">D4</tspan><tspan x="736" dy="14.52">registrasis</tspan></text>
+<path d="M 330 125 L 100 125 L 100 470" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100,470 95.92,460.87 104.08,460.87" fill="#111111"/>
+<text x="232" y="307.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="232" dy="0">data akun &amp; kredensial / sesi</tspan></text>
+<path d="M 450 170 L 450 230" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,230 445.92,220.87 454.08,220.87" fill="#111111"/>
+<text x="582" y="209.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="582" dy="0">akun &amp; kredensial</tspan></text>
+<path d="M 570 125 L 570 195 L 1160 195 L 1160 230" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1160,230 1155.92,220.87 1164.08,220.87" fill="#111111"/>
+<text x="940" y="193.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="940" dy="0">data admin</tspan></text>
+<path d="M 830 170 L 830 230" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="830,230 825.92,220.87 834.08,220.87" fill="#111111"/>
+<text x="962" y="211.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="962" dy="0">event</tspan></text>
+<path d="M 1460 500 L 1400 500 L 1400 125 L 960 125" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="960,125 969.13,120.92 969.13,129.08" fill="#111111"/>
+<text x="1380" y="307.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="1380" dy="0">data event / konfirmasi</tspan></text>
+<path d="M 1545 470 L 1545 35 L 570 35 L 570 80" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="570,80 565.92,70.87 574.08,70.87" fill="#8a8a8a"/>
+<text x="1120" y="33.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="1120" dy="0">kredensial admin / sesi</tspan></text>
+<path d="M 960 125 L 1000 125 L 1000 515 L 960 515" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="960,515 969.13,510.92 969.13,519.08" fill="#8a8a8a"/>
+<text x="1130" y="327.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="1130" dy="0">data event publik</tspan></text>
+<path d="M 220 515 L 720 515" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="720,515 710.87,519.08 710.87,510.92" fill="#111111"/>
+<text x="580" y="511.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="580" dy="0">info event, tiket &amp; riwayat</tspan></text>
+<path d="M 840 560 L 840 780" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="840,780 835.92,770.87 844.08,770.87" fill="#111111"/>
+<text x="972" y="685.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="972" dy="0">data registrasi</tspan></text>
+<path d="M 135 560 L 135 685 L 330 685" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="330,685 320.87,689.08 320.87,680.92" fill="#111111"/>
+<text x="266" y="645.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="266" dy="0">pilih &amp; daftar event</tspan></text>
+<path d="M 570 685 L 640 685 L 640 262 L 730 262" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="730,262 720.87,266.08 720.87,257.92" fill="#111111"/>
+<text x="752" y="425.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="752" dy="0">validasi kuota &amp; event</tspan></text>
+<path d="M 450 730 L 450 900 L 840 900 L 840 844" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="840,844 844.08,853.13 835.92,853.13" fill="#111111"/>
+<text x="720" y="895.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="720" dy="0">simpan registrasi</tspan></text>
+<path d="M 1545 560 L 1545 685 L 1350 685" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1350,685 1359.13,680.92 1359.13,689.08" fill="#111111"/>
+<text x="1520" y="651.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="1520" dy="0">keputusan verifikasi</tspan></text>
+<path d="M 1110 685 L 1000 685 L 1000 812 L 950 812" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="950,812 959.13,807.92 959.13,816.08" fill="#111111"/>
+<text x="1125" y="751.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="1125" dy="0">update status</tspan></text>
+<text x="56" y="969.47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#555555" text-anchor="start"><tspan x="56" dy="0">P1–P5 = proses • D1–D4 = penyimpanan data • Garis putus-putus = aliran alternatif</tspan></text>
+</svg>

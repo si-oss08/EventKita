@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080">
+<title>04-Class-Diagram</title>
+<rect width="1600" height="1080" fill="#ffffff"/>
+<text x="56" y="46.72" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#111111" text-anchor="start"><tspan x="56" dy="0">Class Diagram — EventKita</tspan></text>
+<text x="56" y="68.86" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#8a8a8a" text-anchor="start"><tspan x="56" dy="0">Struktur class model Eloquent, controller, atribut, metode, dan relasi antar model.</tspan></text>
+<path d="M 50 1020 L 1550 1020" fill="none" stroke="#c9c9c9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="1045.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="start"><tspan x="56" dy="0">ERRORWEB • EVENTKITA • RANCANGAN SISTEM</tspan></text>
+<text x="1544" y="1045.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="end"><tspan x="1544" dy="0">Platform Pendaftaran dan Manajemen Event</tspan></text>
+<rect x="60" y="100" width="450" height="38" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="66" y="122.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="66" dy="0">AuthController</tspan></text>
+<rect x="60" y="138" width="450" height="240" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="66" y="153" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="66" dy="0">+ showLogin()</tspan><tspan x="66" dy="14.52">+ showRegister()</tspan><tspan x="66" dy="14.52">+ register(Request)</tspan><tspan x="66" dy="14.52">+ login(Request)</tspan><tspan x="66" dy="14.52">+ logout(Request)</tspan><tspan x="66" dy="14.52">+ showAdminLogin()</tspan><tspan x="66" dy="14.52">+ adminLogin(Request)</tspan><tspan x="66" dy="14.52">+ adminLogout(Request)</tspan><tspan x="66" dy="14.52">+ showProfile()</tspan><tspan x="66" dy="14.52">+ updateProfile(Request)</tspan></text>
+<rect x="570" y="100" width="450" height="38" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="576" y="122.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="576" dy="0">EventController</tspan></text>
+<rect x="570" y="138" width="450" height="174" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="576" y="153" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="576" dy="0">+ index()</tspan><tspan x="576" dy="14.52">+ show(slug)</tspan><tspan x="576" dy="14.52">+ dashboard()</tspan><tspan x="576" dy="14.52">+ create()</tspan><tspan x="576" dy="14.52">+ store(Request)</tspan><tspan x="576" dy="14.52">+ edit(Event)</tspan><tspan x="576" dy="14.52">+ update(Request, Event)</tspan></text>
+<rect x="1080" y="100" width="450" height="38" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="1086" y="122.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="1086" dy="0">RegistrasiController</tspan></text>
+<rect x="1080" y="138" width="450" height="130" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="1086" y="153" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1086" dy="0">+ index()</tspan><tspan x="1086" dy="14.52">+ store(Request, id)</tspan><tspan x="1086" dy="14.52">+ showTicket(kode)</tspan><tspan x="1086" dy="14.52">+ adminPendaftar()</tspan><tspan x="1086" dy="14.52">+ verifikasi(Request, id)</tspan></text>
+<rect x="80" y="620" width="300" height="38" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="86" y="642.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="86" dy="0">User</tspan></text>
+<rect x="80" y="658" width="300" height="130" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="86" y="673" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="86" dy="0">- id</tspan><tspan x="86" dy="14.52">- name</tspan><tspan x="86" dy="14.52">- email</tspan><tspan x="86" dy="14.52">- password</tspan><tspan x="86" dy="14.52"></tspan><tspan x="86" dy="14.52">+ registrasis()</tspan></text>
+<rect x="430" y="620" width="300" height="38" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="436" y="642.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="436" dy="0">Admin</tspan></text>
+<rect x="430" y="658" width="300" height="174" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="436" y="673" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="436" dy="0">- id</tspan><tspan x="436" dy="14.52">- nama_admin</tspan><tspan x="436" dy="14.52">- username</tspan><tspan x="436" dy="14.52">- email</tspan><tspan x="436" dy="14.52">- password</tspan><tspan x="436" dy="14.52">- is_active</tspan><tspan x="436" dy="14.52"></tspan><tspan x="436" dy="14.52">+ events()</tspan></text>
+<rect x="780" y="620" width="340" height="38" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="786" y="642.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="786" dy="0">Event</tspan></text>
+<rect x="780" y="658" width="340" height="328" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="786" y="673" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="786" dy="0">- id</tspan><tspan x="786" dy="14.52">- admin_id</tspan><tspan x="786" dy="14.52">- judul</tspan><tspan x="786" dy="14.52">- slug</tspan><tspan x="786" dy="14.52">- deskripsi</tspan><tspan x="786" dy="14.52">- lokasi</tspan><tspan x="786" dy="14.52">- tanggal_mulai</tspan><tspan x="786" dy="14.52">- tanggal_selesai</tspan><tspan x="786" dy="14.52">- kuota</tspan><tspan x="786" dy="14.52">- harga</tspan><tspan x="786" dy="14.52">- poster</tspan><tspan x="786" dy="14.52">- status</tspan><tspan x="786" dy="14.52"></tspan><tspan x="786" dy="14.52">+ admin()</tspan><tspan x="786" dy="14.52">+ registrasis()</tspan></text>
+<rect x="1170" y="620" width="340" height="38" fill="#111111" stroke="#111111" stroke-width="1.6"/>
+<text x="1176" y="642.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="1176" dy="0">Registrasi</tspan></text>
+<rect x="1170" y="658" width="340" height="240" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="1176" y="673" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="start"><tspan x="1176" dy="0">- id</tspan><tspan x="1176" dy="14.52">- user_id</tspan><tspan x="1176" dy="14.52">- event_id</tspan><tspan x="1176" dy="14.52">- kode_registrasi</tspan><tspan x="1176" dy="14.52">- status</tspan><tspan x="1176" dy="14.52">- catatan</tspan><tspan x="1176" dy="14.52">- tanggal_daftar</tspan><tspan x="1176" dy="14.52">- softDeletes</tspan><tspan x="1176" dy="14.52"></tspan><tspan x="1176" dy="14.52">+ user()</tspan><tspan x="1176" dy="14.52">+ event()</tspan></text>
+<path d="M 285 378 L 230 620" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="230,620 228.05,610.19 236,612" fill="#8a8a8a"/>
+<text x="330" y="500.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="end"><tspan x="330" dy="0">menggunakan</tspan></text>
+<path d="M 400 378 L 580 620" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="580,620 571.28,615.11 577.82,610.24" fill="#8a8a8a"/>
+<text x="500" y="500.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="500" dy="0">menggunakan</tspan></text>
+<path d="M 795 312 L 950 620" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="950,620 942.25,613.68 949.54,610.01" fill="#8a8a8a"/>
+<text x="920" y="474.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="middle"><tspan x="920" dy="0">menggunakan</tspan></text>
+<path d="M 1305 268 L 1340 620" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="1340,620 1335.04,611.32 1343.15,610.51" fill="#8a8a8a"/>
+<text x="1434" y="474.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" text-anchor="end"><tspan x="1434" dy="0">menggunakan</tspan></text>
+<path d="M 380 660 L 360 660 L 360 570 L 1340 570 L 1340 620" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1340,620 1335.92,610.87 1344.08,610.87" fill="#111111"/>
+<text x="365" y="650.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="365" dy="0">1</tspan></text>
+<text x="1335" y="604.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="1335" dy="0">0..*</tspan></text>
+<path d="M 730 740 L 780 740" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="780,740 770.87,744.08 770.87,735.92" fill="#111111"/>
+<text x="735" y="728.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="735" dy="0">1</tspan></text>
+<text x="797" y="728.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="797" dy="0">0..*</tspan></text>
+<path d="M 1120 740 L 1170 740" fill="none" stroke="#111111" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1170,740 1160.87,744.08 1160.87,735.92" fill="#111111"/>
+<text x="1125" y="728.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="1125" dy="0">1</tspan></text>
+<text x="1185" y="728.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle"><tspan x="1185" dy="0">0..*</tspan></text>
+<rect x="60" y="1000" width="1480" height="40" rx="4" ry="4" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="1"/>
+<text x="66" y="1015" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#222222" text-anchor="start"><tspan x="66" dy="0">Garis solid = asosiasi model • Garis putus-putus = dependensi controller → model • - = atribut, + = metode</tspan></text>
+</svg>
