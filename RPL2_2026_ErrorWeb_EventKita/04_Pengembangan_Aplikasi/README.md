@@ -6,15 +6,15 @@ Folder ini berisi catatan pengembangan aplikasi EventKita. Kode sumber tidak dis
 
 | Atribut | Keterangan |
 | --- | --- |
-| Repositori | <https://github.com/OzraFerdian/EventKita> |
-| URL clone | `https://github.com/OzraFerdian/EventKita.git` |
+| Repositori | <https://github.com/si-oss08/EventKita> |
+| URL clone | `https://github.com/si-oss08/EventKita.git` |
 | Branch utama | `main` |
 | Aplikasi lokal | <http://eventkita.test/> |
 | Aplikasi publik | <https://eventkita.infinityfreeapp.com/> |
 | Lisensi | MIT |
 
 ```bash
-git clone https://github.com/OzraFerdian/EventKita.git
+git clone https://github.com/si-oss08/EventKita.git
 cd EventKita
 ```
 

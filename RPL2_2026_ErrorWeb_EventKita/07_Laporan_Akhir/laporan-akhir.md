@@ -11,7 +11,7 @@
 | Teknologi | Laravel 13.38.0, PHP 8.4.28, MySQL, Tailwind CSS 4, Vite |
 | Aplikasi publik | <https://eventkita.infinityfreeapp.com/> |
 | Aplikasi lokal | <http://eventkita.test/> |
-| Repositori | <https://github.com/OzraFerdian/EventKita> |
+| Repositori | <https://github.com/si-oss08/EventKita> |
 | Tanggal | 2 Desember 2026 |
 
 ---
@@ -236,6 +236,6 @@ npm run build
 - [README utama](../README.md)
 - [Panduan penggunaan](panduan-penggunaan-aplikasi.md)
 - [Panduan favicon dan splash](../panduan-favicon-splash.md)
-- [Repositori GitHub](https://github.com/OzraFerdian/EventKita)
+- [Repositori GitHub](https://github.com/si-oss08/EventKita)
 - [Aplikasi publik](https://eventkita.infinityfreeapp.com/)
 - [Aplikasi lokal](http://eventkita.test/)
