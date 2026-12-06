@@ -6,8 +6,8 @@ Folder ini berisi catatan pengembangan aplikasi EventKita. Kode sumber tidak dis
 
 | Atribut | Keterangan |
 | --- | --- |
-| Repositori | <https://github.com/si-oss08/EventKita> |
-| URL clone | `https://github.com/si-oss08/EventKita.git` |
+| Repositori | <https://github.com/si-oss08/EventKita>, <https://github.com/ferdimuhammed777-ux/EventKita> |
+| URL clone | `https://github.com/si-oss08/EventKita.git` `https://github.com/ferdimuhammed777-ux/EventKita.git`|
 | Branch utama | `main` |
 | Aplikasi lokal | <http://eventkita.test/> |
 | Aplikasi publik | <https://eventkita.infinityfreeapp.com/> |
@@ -15,6 +15,10 @@ Folder ini berisi catatan pengembangan aplikasi EventKita. Kode sumber tidak dis
 
 ```bash
 git clone https://github.com/si-oss08/EventKita.git
+cd EventKita
+```
+```bash
+git clone https://github.com/ferdimuhammed777-ux/EventKita.git
 cd EventKita
 ```
 

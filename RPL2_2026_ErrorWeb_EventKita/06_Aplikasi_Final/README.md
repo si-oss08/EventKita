@@ -6,7 +6,7 @@ Folder ini berisi catatan aplikasi final EventKita. Kode sumber tetap berada di 
 | --- | --- |
 | Proyek | EventKita |
 | Sumber aplikasi | Root repository Laravel (`app/`, `routes/`, `resources/`, `database/`) |
-| Repositori | <https://github.com/si-oss08/EventKita> |
+| Repositori | <https://github.com/si-oss08/EventKita>,<https://github.com/ferdimuhammed777-ux/EventKita> |
 | Aplikasi publik | <https://eventkita.infinityfreeapp.com/> |
 | Aplikasi lokal | <http://eventkita.test/> |
 | Hosting | InfinityFree (PHP 8.3+) |
@@ -18,7 +18,7 @@ Folder ini berisi catatan aplikasi final EventKita. Kode sumber tetap berada di 
 | --- | --- | --- |
 | Publik | <https://eventkita.infinityfreeapp.com/> | Dapat diakses siapa saja melalui browser |
 | Lokal | <http://eventkita.test/> | Laravel Herd di komputer pengembang |
-| Repositori | <https://github.com/si-oss08/EventKita> | Kode sumber aplikasi |
+| Repositori | <https://github.com/si-oss08/EventKita>, <https://github.com/ferdimuhammed777-ux/EventKita> | Kode sumber aplikasi |
 
 Aplikasi publik menggunakan hosting gratis InfinityFree. Halaman pertama dapat menampilkan pemeriksaan cookie dari penyedia hosting sebelum aplikasi dimuat; muat ulang halaman bila perlu.
 
