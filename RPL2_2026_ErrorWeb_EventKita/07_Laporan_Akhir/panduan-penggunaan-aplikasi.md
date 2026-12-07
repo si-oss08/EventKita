@@ -7,7 +7,7 @@
 | Proyek | EventKita |
 | Dokumen | Panduan Penggunaan Aplikasi |
 | Kelompok | ErrorWeb - Kelas 5.2 |
-| Penyusun | Ozra Ferdian (20105111054), Muhammed Ferdy (20105111058) |
+| Penyusun | Ozra Ferdian (24105111054), Muhammed Ferdy (24105111058) |
 | Versi dokumen | 1.0 |
 | Tanggal | 2 Desember 2026 |
 | Aplikasi publik | <https://eventkita.infinityfreeapp.com/> |

@@ -6,7 +6,7 @@
 | --- | --- |
 | Proyek | EventKita |
 | Kelompok | ErrorWeb - Kelas 5.2 |
-| Penyusun | Ozra Ferdian (20105111054), Muhammed Ferdy (20105111058) |
+| Penyusun | Ozra Ferdian (24105111054), Muhammed Ferdy (24105111058) |
 | Dosen Pengampu | Zikrul Khalid |
 | Teknologi | Laravel 13.38.0, PHP 8.4.28, MySQL, Tailwind CSS 4, Vite |
 | Aplikasi publik | <https://eventkita.infinityfreeapp.com/> |
